@@ -1,0 +1,6 @@
+{
+  "name": "Chattrix",
+  "description": "Chattrix — let's be friends. Real-time messaging, voice & video calls, file sharing, status stories, and trending video reels in a dark-theme social hub.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
