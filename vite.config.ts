@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/chattrix/',
+    base: process.env.GITHUB_ACTIONS === 'true' ? '/chattrix/' : '/',
     plugins: [
       react(),
       tailwindcss(),
